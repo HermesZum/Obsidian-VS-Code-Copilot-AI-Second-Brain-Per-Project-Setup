@@ -32,7 +32,7 @@
     ""
   ],
   "startup_templates": [
-    "_template-adr.md"
+    ""
   ],
   "intellisense_render": 1,
   "ignore_folders_on_creation": [
