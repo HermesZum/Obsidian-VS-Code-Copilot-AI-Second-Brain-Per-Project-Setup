@@ -23,8 +23,7 @@ This is a YouTube video course tutorial that teaches developers how to build a s
 - CLAUDE.md complete — AI context is ready
 
 ### Broken / Blocked
-- **[BUG]** Partial fill edge case in risk manager — exposure doubles on back-to-back partial fills (`bugs/partial-fill-issue.md`)
-- **[BUG]** Order placement times out under high load — `GatewayTimeoutError` fires too early (`bugs/order-timeout-error.md`)
+- None
 
 ### Focus right now
 - Slippage tolerance spec is in-progress (`specs/slippage-tolerance-config.md`) — acceptance criteria drafted, implementation not started

@@ -1,7 +1,7 @@
 ---
 title: Order placement times out under high load
 date: 2026-05-20
-status: open
+status: fixed
 ---
 
 # Bug: Order placement times out under high load

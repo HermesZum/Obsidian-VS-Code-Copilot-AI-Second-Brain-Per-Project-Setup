@@ -1,7 +1,7 @@
 ---
 title: Partial fill edge case in risk manager
 date: 2026-05-14
-status: open
+status: fixed
 ---
 
 # Bug: Partial fill edge case in risk manager
