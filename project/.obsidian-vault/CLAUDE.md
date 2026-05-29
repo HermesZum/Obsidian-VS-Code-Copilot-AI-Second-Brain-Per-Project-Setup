@@ -16,17 +16,18 @@ This is a YouTube video course tutorial that teaches developers how to build a s
 
 > Update this section every time you return after a break. Thirty seconds here saves five minutes of re-orientation.
 
-**Last updated:** 2026-05-26
+**Last updated:** 2026-05-14
 
 ### Working
 - Vault folder structure is in place (inbox, daily, specs, decisions, bugs, retro)
-- CLAUDE.md started — project description and tech stack written
+- CLAUDE.md complete — AI context is ready
 
 ### Broken / Blocked
-- Nothing broken yet; project is in initial setup
+- **[BUG]** Partial fill edge case in risk manager — exposure doubles on back-to-back partial fills (`bugs/partial-fill-issue.md`)
+- **[BUG]** Order placement times out under high load — `GatewayTimeoutError` fires too early (`bugs/order-timeout-error.md`)
 
 ### Focus right now
-- Finishing CLAUDE.md so the AI has full context before any real work begins
+- Slippage tolerance spec is in-progress (`specs/slippage-tolerance-config.md`) — acceptance criteria drafted, implementation not started
 
 ## Key Decisions Made
 
