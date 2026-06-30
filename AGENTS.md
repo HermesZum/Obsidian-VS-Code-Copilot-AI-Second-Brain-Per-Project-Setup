@@ -30,3 +30,23 @@ App Router, TypeScript, Tailwind CSS, shadcn/ui, Drizzle ORM, deployed on Vercel
 - Never commit `.env` or `.env.local`
 - Never use `useEffect` for data fetching — use server components or TanStack Query
 - API endpoints without authentication must be explicitly marked as public in a comment
+
+## Context Budget
+- Search for the relevant symbol or route before opening a full file
+- Read the file that defines something before files that only consume it
+- Don't re-read files already in context unless they may have changed
+- Avoid loading large generated or schema files in full unless the task needs it
+
+## Fast Routing Map
+| Need              | Read first                          |
+|--------------------|--------------------------------------|
+| Auth logic         | `lib/auth.ts`, `lib/auth-client.ts` |
+| DB schema          | `prisma/schema.prisma` (sections only) |
+| Server actions     | `server/actions/` — search symbol first |
+
+## Definition of Done
+Before declaring any task complete, run in order:
+1. pnpm tsc --noEmit
+2. pnpm lint
+3. pnpm test
+Fix all failures. Do not declare done if any command exits non-zero.
